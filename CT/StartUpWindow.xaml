@@ -1,0 +1,16 @@
+﻿<Window x:Class="StartUpWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CT"
+        mc:Ignorable="d"
+        Title="StartUpWindow" Height="258" Width="514" WindowStartupLocation="CenterScreen" ResizeMode="CanMinimize" Topmost="True" ShowInTaskbar="False" WindowStyle="None" Cursor="AppStarting">
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="Resource/splash.bmp" Stretch="Uniform"/>
+        </Grid.Background>
+        <Label x:Name="lblMessage" Content="プログラムの起動中です..." Margin="0,70,0,0" VerticalAlignment="Center" HorizontalAlignment="Center" Visibility="Hidden" />
+        <Button x:Name="btnMinimize" Content="＿" HorizontalAlignment="Right" Margin="0,4,4,0" VerticalAlignment="Top" Width="20" Height="20" Opacity="0.8" Background="{x:Null}" ToolTip="最小化"/>
+    </Grid>
+</Window>

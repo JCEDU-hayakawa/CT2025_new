@@ -1,0 +1,4 @@
+LIBRARY "ValidateSNCTJ"
+
+EXPORTS
+	ValidateSNCTJ	@1

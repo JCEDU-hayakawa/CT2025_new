@@ -1,0 +1,38 @@
+﻿<Window x:Class="VersionWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CT"
+        mc:Ignorable="d"
+        Title="バージョン情報" Height="436" Width="480" WindowStartupLocation="CenterOwner" ResizeMode="NoResize" Icon="Resource/CT.ico">
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Cursor" Value="Hand" />
+        </Style>
+        <BitmapImage x:Key="imgCredit" UriSource="Resource/credit.bmp" />
+    </Window.Resources>
+    <Grid>
+        <Canvas>
+            <Image x:Name="image" Height="93" Canvas.Left="30" Canvas.Top="10" Width="210" Source="{StaticResource imgCredit }" />
+            <Label x:Name="lblTitle" Content="大学入学共通テスト問題データベース" Canvas.Left="250" Canvas.Top="10" HorizontalContentAlignment="Center" />
+            <Label x:Name="lblSubject" Content="センターTen20xx ○○" Canvas.Left="250" Canvas.Top="30" Width="190" HorizontalContentAlignment="Center" />
+            <Label x:Name="lblVersion" Content="Ver 1.00.0000" Canvas.Left="250" Canvas.Top="50" Width="190" HorizontalContentAlignment="Center" />
+            <Label Canvas.Left="257" Canvas.Top="70" HorizontalContentAlignment="Right">
+                <TextBlock x:Name="txtCopyright" TextAlignment="Right" TextWrapping="NoWrap" />
+            </Label>
+            <Canvas x:Name="frame"  Height="68" Canvas.Left="30" Canvas.Top="128" Width="405" Background="{DynamicResource {x:Static SystemColors.InactiveBorderBrushKey}}">
+                <Label Content="名前：" Canvas.Left="0" HorizontalContentAlignment="Right" Width="90" Canvas.Top="0" />
+                <Label Content="法人名：" Canvas.Left="0" HorizontalContentAlignment="Right" Width="90" Canvas.Top="20" />
+                <Label Content="シリアル番号：" Canvas.Left="0" HorizontalContentAlignment="Right" Width="90" Canvas.Top="40" />
+                <Label x:Name="lblName" Content="名前" Canvas.Left="84" Canvas.Top="0" />
+                <Label x:Name="lblHoujin" Content="法人名" Canvas.Left="84" Canvas.Top="20" />
+                <Label x:Name="lblSerial" Content="シリアル番号" Canvas.Left="84" Canvas.Top="40" />
+            </Canvas>
+            <Label Canvas.Left="20" Canvas.Top="202" Width="425">
+                <TextBlock x:Name="txtCoution" TextWrapping="Wrap" />
+            </Label>
+            <Button x:Name="btnOK" Content="ＯＫ" Canvas.Left="200" Canvas.Top="370" Width="76" />
+        </Canvas>
+    </Grid>
+</Window>

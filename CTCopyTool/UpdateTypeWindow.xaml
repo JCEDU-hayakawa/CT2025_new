@@ -1,0 +1,24 @@
+﻿<Window x:Class="CtCopyTool.UpdateTypeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CtCopyTool"
+        mc:Ignorable="d"
+        Title="センターTen20$$CTYEAR$$コピーツール - データのコピー" Height="285" Width="480" WindowStartupLocation="CenterOwner" ShowInTaskbar="False" ResizeMode="NoResize" Icon="Resource/CtCopyTool.ico" Closed="Window_Closed" >
+    <Grid>
+        <StackPanel>
+            <TextBlock x:Name="txtCaption1" TextWrapping="Wrap" Margin="26,20,26,0" Text="問題データのインストール方法を選択してください。" />
+            <TextBlock x:Name="txtCaption2a" TextWrapping="Wrap" Margin="26,20,26,0" Text="［追加インストール］" />
+            <TextBlock x:Name="txtCaption2b" TextWrapping="Wrap" Margin="46,5,26,0" Text="センターTen2004、同2004Plus、同2005 ～ 同20xxの問題データがインストール済みの場合" />
+            <TextBlock x:Name="txtCaption3a" TextWrapping="Wrap" Margin="26,20,26,0" Text="［新規インストール］" />
+            <TextBlock x:Name="txtCaption3b" TextWrapping="Wrap" Margin="46,5,26,0" Text="これまでとは別のPCへのインストールや問題データの再構築を行う場合" />
+            <TextBlock x:Name="txtCaption3c" TextWrapping="Wrap" Margin="46,5,26,0" Text="センターTen2004、同2004Plus、同2005 ～ 同20xxをご用意ください" />
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button x:Name="btnAdd" Content="追加インストール" Margin="20,20,0,0" Width="120" Height="22" Click="btnAdd_Click" />
+                <Button x:Name="btnNew" Content="新規インストール" Margin="20,20,20,0" Width="120" Height="22" Click="btnNew_Click" />
+                <Button x:Name="btnCancel" Content="キャンセル" Margin="0,20,20,0" Width="120" Height="22" Click="btnCancel_Click" />
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

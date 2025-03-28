@@ -1,0 +1,41 @@
+﻿<Window x:Class="SerialChk.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SerialChk"
+        mc:Ignorable="d"
+        Title="アップグレード対象製品の認証を行います" Height="240" Width="400" WindowStartupLocation="CenterScreen" ResizeMode="NoResize" Loaded="Window_Loaded" Closed="Window_Closed" >
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Cursor" Value="Hand" />
+        </Style>
+    </Window.Resources>
+    <Grid>
+        <StackPanel Orientation="Vertical">
+            <Label Margin="15,10,15,15">
+                <TextBlock TextWrapping="Wrap"> <!-- TODO:【年度修正】 -->
+                    この製品はセンターTen2025アップグレード版です。<LineBreak /><LineBreak />
+                    アップグレード対象製品の認証を行いますので、<LineBreak />
+                    センターTen2024（通常版もしくはアップグレード版）いずれかの<LineBreak />
+                    同一タイトルをご用意いただき、そのシリアルNoを入力してください。
+                </TextBlock>
+            </Label>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <TextBox x:Name="txtAAAA" MaxLength="4" Text="" Width="40" Height="22" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" FontFamily="Yu Gothic" FontSize="14" InputMethod.IsInputMethodEnabled="False" PreviewTextInput="TxtAAAA_PreviewTextInput" CommandManager.PreviewExecuted="TxtAAAA_PreviewExecuted" TextChanged="TxtAAAA_TextChanged" GotFocus="TxtAAAA_GotFocus" LostFocus="TxtAAAA_LostFocus" KeyDown="TxtAAAA_KeyDown" />
+                <Label Content="－" Width="22" Height="28" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" FontFamily="Yu Gothic" />
+                <TextBox x:Name="txtBBBB" MaxLength="4" Text="" Width="40" Height="22" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" FontFamily="Yu Gothic" FontSize="14" InputMethod.IsInputMethodEnabled="False" PreviewTextInput="TxtBBBB_PreviewTextInput" CommandManager.PreviewExecuted="TxtBBBB_PreviewExecuted" TextChanged="TxtBBBB_TextChanged" GotFocus="TxtBBBB_GotFocus" LostFocus="TxtBBBB_LostFocus" KeyDown="TxtBBBB_KeyDown" />
+                <Label Content="－" Width="22" Height="28" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" FontFamily="Yu Gothic" />
+                <TextBox x:Name="txtCCCC" MaxLength="4" Text="" Width="40" Height="22" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" FontFamily="Yu Gothic" FontSize="14" InputMethod.IsInputMethodEnabled="False" PreviewTextInput="TxtCCCC_PreviewTextInput" CommandManager.PreviewExecuted="TxtCCCC_PreviewExecuted" TextChanged="TxtCCCC_TextChanged" GotFocus="TxtCCCC_GotFocus" LostFocus="TxtCCCC_LostFocus" KeyDown="TxtCCCC_KeyDown" Visibility="Visible" />
+                <TextBox x:Name="txtMSK1" MaxLength="4" Text="****" Width="40" Height="22" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" FontFamily="Yu Gothic" FontSize="16" Visibility="Collapsed" IsReadOnly="True" Background="LightGray" />
+                <Label Content="－" Width="22" Height="28" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" FontFamily="Yu Gothic" />
+                <TextBox x:Name="txtDDDD" MaxLength="4" Text="" Width="40" Height="22" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" FontFamily="Yu Gothic" FontSize="14" InputMethod.IsInputMethodEnabled="False" PreviewTextInput="TxtDDDD_PreviewTextInput" CommandManager.PreviewExecuted="TxtDDDD_PreviewExecuted" TextChanged="TxtDDDD_TextChanged" GotFocus="TxtDDDD_GotFocus" LostFocus="TxtDDDD_LostFocus" KeyDown="TxtDDDD_KeyDown" Visibility="Visible" />
+                <TextBox x:Name="txtMSK2" MaxLength="4" Text="****" Width="40" Height="22" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" FontFamily="Yu Gothic" FontSize="16" Visibility="Collapsed" IsReadOnly="True" Background="LightGray" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button x:Name="btnOK" Margin="0,15,20,0" Width="80" Height="20" Content="OK" Click="BtnOK_Click" />
+                <Button x:Name="btnCancel" Margin="20,15,0,0" Width="80" Height="20" Content="キャンセル" Click="BtnCancel_Click" />
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,21 @@
+﻿<Window x:Class="CtCopyTool.MoveSelectDirWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CtCopyTool"
+        mc:Ignorable="d"
+        Title="センターTen20$$CTYEAR$$コピーツール - データの移動" Height="160" Width="500" WindowStartupLocation="CenterOwner" ShowInTaskbar="False" ResizeMode="NoResize" Icon="Resource/CtCopyTool.ico" Closed="Window_Closed" >
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <Label x:Name="lblSrcDriveInfo" Grid.Row="0" Margin="20,10,0,0" Content="選択されたデータは「センターTen???? ？？？」です。" />
+        <Label x:Name="lblMessage" Grid.Row="1" Margin="20,00,0,0" Content="移動先のドライブを指定して、[次へ]をクリックしてください。" />
+        <ComboBox x:Name="cboDstDrive" Grid.Row="2" HorizontalAlignment="Left" Margin="20,10,0,0" Width="280" Height="26" />
+        <Button x:Name="btnOK" Grid.Row="1" Margin="0,0,20,0" HorizontalAlignment="Right" Content="次へ" Width="75" Height="26" Click="btnOK_Click"/>
+        <Button x:Name="btnCancel" Grid.Row="2" Margin="0,10,20,0" HorizontalAlignment="Right" Content="戻る" Width="75" Height="26" Click="btnCancel_Click"/>
+    </Grid>
+</Window>

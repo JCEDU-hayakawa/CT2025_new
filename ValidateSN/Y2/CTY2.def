@@ -1,0 +1,4 @@
+LIBRARY "ValidateSNCTY2"
+
+EXPORTS
+	ValidateSNCTY2	@1

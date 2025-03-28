@@ -1,0 +1,102 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:CT">
+    <Style x:Key="ButtonStyle" TargetType="Button">
+        <Setter Property="Cursor" Value="Hand" />
+    </Style>
+    <!-- [テキストサイズ] -->
+    <BitmapImage x:Key="imgTextSizeSoff" UriSource="../Resource/text_size_S_off.bmp" />
+    <BitmapImage x:Key="imgTextSizeSon" UriSource="../Resource/text_size_S_on.bmp" />
+    <BitmapImage x:Key="imgTextSizeMoff" UriSource="../Resource/text_size_M_off.bmp" />
+    <BitmapImage x:Key="imgTextSizeMon" UriSource="../Resource/text_size_M_on.bmp" />
+    <BitmapImage x:Key="imgTextSizeLoff" UriSource="../Resource/text_size_L_off.bmp" />
+    <BitmapImage x:Key="imgTextSizeLon" UriSource="../Resource/text_size_L_on.bmp" />
+    <!-- [ヒストリー開閉] -->
+    <BitmapImage x:Key="imgOpenHistory1" UriSource="../Resource/icon_scale - E-mini_up.png" />
+    <BitmapImage x:Key="imgOpenHistory2" UriSource="../Resource/icon_scale - E-mini_up_over.png" />
+    <BitmapImage x:Key="imgCloseHistory1" UriSource="../Resource/icon_scale - E-mini_down.png" />
+    <BitmapImage x:Key="imgCloseHistory2" UriSource="../Resource/icon_scale - E-mini_down_over.png" />
+    <!-- [プレビューエリア開閉] -->
+    <BitmapImage x:Key="imgOpenPreview1" UriSource="../Resource/icon_scale - E-mini_left.png" />
+    <BitmapImage x:Key="imgOpenPreview2" UriSource="../Resource/icon_scale - E-mini_left_over.png" />
+    <BitmapImage x:Key="imgClosePreview1" UriSource="../Resource/icon_scale - E-mini_right.png" />
+    <BitmapImage x:Key="imgClosePreview2" UriSource="../Resource/icon_scale - E-mini_right_over.png" />
+    <!-- [検索入力、ヒストリーエリア開閉] -->
+    <BitmapImage x:Key="imgOpenKensaku1" UriSource="../Resource/icon_scale - E-mini_right.png" />
+    <BitmapImage x:Key="imgOpenKensaku2" UriSource="../Resource/icon_scale - E-mini_right_over.png" />
+    <BitmapImage x:Key="imgCloseKensaku1" UriSource="../Resource/icon_scale - E-mini_left.png" />
+    <BitmapImage x:Key="imgCloseKensaku2" UriSource="../Resource/icon_scale - E-mini_left_over.png" />
+    <!-- [簡易表示開閉] -->
+    <BitmapImage x:Key="imgOpenKanihyoji1" UriSource="../Resource/icon_scale - E-mini_down.png" />
+    <BitmapImage x:Key="imgOpenKanihyoji2" UriSource="../Resource/icon_scale - E-mini_down_over.png" />
+    <BitmapImage x:Key="imgCloseKanihyoji1" UriSource="../Resource/icon_scale - E-mini_up.png" />
+    <BitmapImage x:Key="imgCloseKanihyoji2" UriSource="../Resource/icon_scale - E-mini_up_over.png" />
+    <!-- [備考編集不可/可] -->
+    <BitmapImage x:Key="imgKey03" UriSource="../Resource/icon_lock - A.png" />
+    <BitmapImage x:Key="imgKey04" UriSource="../Resource/icon_unlock - C.png" />
+    <!-- [簡易表示編集不可/可] -->
+    <BitmapImage x:Key="imgKey01" UriSource="../Resource/icon_lock - A.png" />
+    <BitmapImage x:Key="imgKey02" UriSource="../Resource/icon_unlock - C.png" />
+    <!-- [簡易表示拡大/縮小] -->
+    <BitmapImage x:Key="imgEnlarge01" UriSource="../Resource/icon_expand - E.png" />
+    <BitmapImage x:Key="imgEnlarge02" UriSource="../Resource/icon_compress - E.png" />
+    <!-- [分析] -->
+    <BitmapImage x:Key="imgDispInfo01" UriSource="../Resource/icon_analysis - A.png" />
+    <BitmapImage x:Key="imgDispInfo02" UriSource="../Resource/icon_analysis_off - A.png" />
+    <!-- [解説] -->
+    <BitmapImage x:Key="imgWordExp01" UriSource="../Resource/icon_explanation - A.png" />
+    <BitmapImage x:Key="imgWordExp02" UriSource="../Resource/icon_explanation_off - A.png" />
+    <!-- [解答] -->
+    <BitmapImage x:Key="imgWordAns01" UriSource="../Resource/icon_answer - A.png" />
+    <BitmapImage x:Key="imgWordAns02" UriSource="../Resource/icon_answer_off - A.png" />
+    <!-- [単問] -->
+    <BitmapImage x:Key="imgWordSingle01" UriSource="../Resource/icon_single - A.png" />
+    <BitmapImage x:Key="imgWordSingle02" UriSource="../Resource/icon_single_off - A.png" />
+    <!-- [全問] -->
+    <BitmapImage x:Key="imgWordAll01" UriSource="../Resource/icon_all - A.png" />
+    <BitmapImage x:Key="imgWordAll02" UriSource="../Resource/icon_all_off - A.png" />
+    <!-- [テキスト] -->
+    <BitmapImage x:Key="imgText01" UriSource="../Resource/icon_text - A.png" />
+    <BitmapImage x:Key="imgText02" UriSource="../Resource/icon_text_off - A.png" />
+    <!-- [PDF] -->
+    <BitmapImage x:Key="imgPdf01" UriSource="../Resource/icon_pdf - A.png" />
+    <BitmapImage x:Key="imgPdf02" UriSource="../Resource/icon_pdf_off - A.png" />
+    <!-- [音声] -->
+    <BitmapImage x:Key="imgListenSound01" UriSource="../Resource/icon_sound - B.png" />
+    <BitmapImage x:Key="imgListenSound02" UriSource="../Resource/icon_sound_off - B.png" />
+    <!-- [トレイクリア] -->
+    <BitmapImage x:Key="imgTorayClaer" UriSource="../Resource/icon_clear_tray - E.png" />
+    <!-- [テスト出力] -->
+    <BitmapImage x:Key="imgPrintTest" UriSource="../Resource/icon_create_test - B.png" />
+    <!-- [↓] -->
+    <BitmapImage x:Key="imgDown" UriSource="../Resource/icon_arrow_down - C.png" />
+    <!-- [↑] -->
+    <BitmapImage x:Key="imgUp" UriSource="../Resource/icon_arrow_up - C.png" />
+    <!-- [全チェックオフ] -->
+    <BitmapImage x:Key="imgCheckOff" UriSource="../Resource/icon_check_off - A.png" />
+    <!-- [全チェックオン] -->
+    <BitmapImage x:Key="imgCheckOn" UriSource="../Resource/icon_check_on - D.png" />
+    <!-- [トレイに入れる] -->
+    <BitmapImage x:Key="imgTorayIn01" UriSource="../Resource/icon_tray - A.png" />
+    <BitmapImage x:Key="imgTorayIn02" UriSource="../Resource/icon_tray_off - A.png" />
+    <!-- [→CSV] -->
+    <BitmapImage x:Key="imgExp" UriSource="../Resource/icon_csv_export - A.png" />
+    <!-- [検索クリア] -->
+    <BitmapImage x:Key="imgKensakuClear" UriSource="../Resource/icon_clear - F.png" />
+    <!-- [→] -->
+    <BitmapImage x:Key="imgRight" UriSource="../Resource/icon_arrow_forward - C.png" />
+    <!-- [←] -->
+    <BitmapImage x:Key="imgLeft" UriSource="../Resource/icon_arrow_back - C.png" />
+    <!-- [→CSV] -->
+    <BitmapImage x:Key="imgExpHistory" UriSource="../Resource/icon_csv_export - A.png" />
+    <!-- [←CSV] -->
+    <BitmapImage x:Key="imgInpHistory" UriSource="../Resource/icon_csv_import - A.png" />
+    <!-- [検索ヘルプ] -->
+    <BitmapImage x:Key="imgButtonHelp" UriSource="../Resource/icon_help.png" />
+    <!-- [検索実行] -->
+    <BitmapImage x:Key="imgMegane" UriSource="../Resource/icon_search.png" />
+    <!-- [検索クリア] -->
+    <BitmapImage x:Key="imgKensakuClear2" UriSource="../Resource/icon_clear - F.png" />
+    <!-- [←戻る] -->
+    <BitmapImage x:Key="imgBack" UriSource="../Resource/icon_back - A.png" />
+</ResourceDictionary>

@@ -1,0 +1,10 @@
+# Microsoft Developer Studio Generated Dependency File, included by CTY2.mak
+
+.\StdAfx.cpp : \
+	".\StdAfx.h"\
+	"c:\program files\microsoft visual studio\vc98\include\basetsd.h"\
+	
+
+.\CTY2.cpp : \
+	".\CTY2.h"\
+	

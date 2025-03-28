@@ -1,0 +1,4 @@
+LIBRARY "ValidateSNCTM"
+
+EXPORTS
+	ValidateSNCTM	@1

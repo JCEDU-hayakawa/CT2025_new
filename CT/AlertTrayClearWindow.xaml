@@ -1,0 +1,22 @@
+﻿<Window x:Class="AlertTrayClearWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CT"
+        mc:Ignorable="d"
+        Title="確認" Height="160" Width="400" ResizeMode="NoResize" WindowStartupLocation="CenterOwner" Icon="Resource/CT.ico">
+    <Grid VerticalAlignment="Center">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <Label x:Name="lblMessage" Grid.Row="0" Content="ここにメッセージが表示されます" HorizontalAlignment="Center" FontSize="14" />
+        <StackPanel Grid.Row="1" HorizontalAlignment="Center" Orientation="Horizontal">
+            <Button x:Name="btnYes" Content="はい" Margin="0,10,40,0" Width="100" Height="30" />
+            <Button x:Name="btnNo" Content="いいえ" Margin="0,10,0,0" Width="100" Height="30" />
+        </StackPanel>
+        <CheckBox x:Name="chkDontCare" Grid.Row="2" Content="次からはこの確認画面を表示しない" Margin="0,10,0,0" HorizontalAlignment="Center" />
+    </Grid>
+</Window>

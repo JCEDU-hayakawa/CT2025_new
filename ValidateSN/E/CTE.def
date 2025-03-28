@@ -1,0 +1,4 @@
+LIBRARY "ValidateSNCTE"
+
+EXPORTS
+	ValidateSNCTE	@1

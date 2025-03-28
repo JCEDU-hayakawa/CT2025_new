@@ -1,0 +1,102 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:CT">
+    <Style x:Key="ButtonStyle" TargetType="Button">
+        <Setter Property="Cursor" Value="Hand" />
+    </Style>
+    <!-- [テキストサイズ] -->
+    <BitmapImage x:Key="imgTextSizeSoff" UriSource="../Resource/text_size_S_off.bmp" />
+    <BitmapImage x:Key="imgTextSizeSon" UriSource="../Resource/text_size_S_on.bmp" />
+    <BitmapImage x:Key="imgTextSizeMoff" UriSource="../Resource/text_size_M_off.bmp" />
+    <BitmapImage x:Key="imgTextSizeMon" UriSource="../Resource/text_size_M_on.bmp" />
+    <BitmapImage x:Key="imgTextSizeLoff" UriSource="../Resource/text_size_L_off.bmp" />
+    <BitmapImage x:Key="imgTextSizeLon" UriSource="../Resource/text_size_L_on.bmp" />
+    <!-- [ヒストリー開閉] -->
+    <BitmapImage x:Key="imgOpenHistory1" UriSource="../Resource/icon_scale - E-mini_up.png" />
+    <BitmapImage x:Key="imgOpenHistory2" UriSource="../Resource/icon_scale - E-mini_up_over.png" />
+    <BitmapImage x:Key="imgCloseHistory1" UriSource="../Resource/icon_scale - E-mini_down.png" />
+    <BitmapImage x:Key="imgCloseHistory2" UriSource="../Resource/icon_scale - E-mini_down_over.png" />
+    <!-- [プレビューエリア開閉] -->
+    <BitmapImage x:Key="imgOpenPreview1" UriSource="../Resource/icon_scale - E-mini_left.png" />
+    <BitmapImage x:Key="imgOpenPreview2" UriSource="../Resource/icon_scale - E-mini_left_over.png" />
+    <BitmapImage x:Key="imgClosePreview1" UriSource="../Resource/icon_scale - E-mini_right.png" />
+    <BitmapImage x:Key="imgClosePreview2" UriSource="../Resource/icon_scale - E-mini_right_over.png" />
+    <!-- [検索入力、ヒストリーエリア開閉] -->
+    <BitmapImage x:Key="imgOpenKensaku1" UriSource="../Resource/icon_scale - E-mini_right.png" />
+    <BitmapImage x:Key="imgOpenKensaku2" UriSource="../Resource/icon_scale - E-mini_right_over.png" />
+    <BitmapImage x:Key="imgCloseKensaku1" UriSource="../Resource/icon_scale - E-mini_left.png" />
+    <BitmapImage x:Key="imgCloseKensaku2" UriSource="../Resource/icon_scale - E-mini_left_over.png" />
+    <!-- [簡易表示開閉] -->
+    <BitmapImage x:Key="imgOpenKanihyoji1" UriSource="../Resource/icon_scale - E-mini_down.png" />
+    <BitmapImage x:Key="imgOpenKanihyoji2" UriSource="../Resource/icon_scale - E-mini_down_over.png" />
+    <BitmapImage x:Key="imgCloseKanihyoji1" UriSource="../Resource/icon_scale - E-mini_up.png" />
+    <BitmapImage x:Key="imgCloseKanihyoji2" UriSource="../Resource/icon_scale - E-mini_up_over.png" />
+    <!-- [備考編集不可/可] -->
+    <BitmapImage x:Key="imgKey03" UriSource="../Resource/8_1.bmp" />
+    <BitmapImage x:Key="imgKey04" UriSource="../Resource/8_1b.bmp" />
+    <!-- [簡易表示編集不可/可] -->
+    <BitmapImage x:Key="imgKey01" UriSource="../Resource/7_2.bmp" />
+    <BitmapImage x:Key="imgKey02" UriSource="../Resource/7_2b.bmp" />
+    <!-- [簡易表示拡大/縮小] -->
+    <BitmapImage x:Key="imgEnlarge01" UriSource="../Resource/7_1.bmp" />
+    <BitmapImage x:Key="imgEnlarge02" UriSource="../Resource/7_1b.bmp" />
+    <!-- [分析] -->
+    <BitmapImage x:Key="imgDispInfo01" UriSource="../Resource/6_11.bmp" />
+    <BitmapImage x:Key="imgDispInfo02" UriSource="../Resource/g6_11.bmp" />
+    <!-- [解説] -->
+    <BitmapImage x:Key="imgWordExp01" UriSource="../Resource/6_10.bmp" />
+    <BitmapImage x:Key="imgWordExp02" UriSource="../Resource/g6_10.bmp" />
+    <!-- [解答] -->
+    <BitmapImage x:Key="imgWordAns01" UriSource="../Resource/6_7.bmp" />
+    <BitmapImage x:Key="imgWordAns02" UriSource="../Resource/g6_7.bmp" />
+    <!-- [単問] -->
+    <BitmapImage x:Key="imgWordSingle01" UriSource="../Resource/6_6.bmp" />
+    <BitmapImage x:Key="imgWordSingle02" UriSource="../Resource/g6_6.bmp" />
+    <!-- [全問] -->
+    <BitmapImage x:Key="imgWordAll01" UriSource="../Resource/6_5.bmp" />
+    <BitmapImage x:Key="imgWordAll02" UriSource="../Resource/g6_5.bmp" />
+    <!-- [テキスト] -->
+    <BitmapImage x:Key="imgText01" UriSource="../Resource/6_4.bmp" />
+    <BitmapImage x:Key="imgText02" UriSource="../Resource/g6_4.bmp" />
+    <!-- [PDF] -->
+    <BitmapImage x:Key="imgPdf01" UriSource="../Resource/6_3.bmp" />
+    <BitmapImage x:Key="imgPdf02" UriSource="../Resource/g6_3.bmp" />
+    <!-- [音声] -->
+    <BitmapImage x:Key="imgListenSound01" UriSource="../Resource/6_9.bmp" />
+    <BitmapImage x:Key="imgListenSound02" UriSource="../Resource/g6_9.bmp" />
+    <!-- [トレイクリア] -->
+    <BitmapImage x:Key="imgTorayClaer" UriSource="../Resource/5_4.bmp" />
+    <!-- [テスト出力] -->
+    <BitmapImage x:Key="imgPrintTest" UriSource="../Resource/5_3.bmp" />
+    <!-- [↓] -->
+    <BitmapImage x:Key="imgDown" UriSource="../Resource/5_2.bmp" />
+    <!-- [↑] -->
+    <BitmapImage x:Key="imgUp" UriSource="../Resource/5_1.bmp" />
+    <!-- [全チェックオフ] -->
+    <BitmapImage x:Key="imgCheckOff" UriSource="../Resource/4_4.bmp" />
+    <!-- [全チェックオン] -->
+    <BitmapImage x:Key="imgCheckOn" UriSource="../Resource/4_3.bmp" />
+    <!-- [トレイに入れる] -->
+    <BitmapImage x:Key="imgTorayIn01" UriSource="../Resource/4_2.bmp" />
+    <BitmapImage x:Key="imgTorayIn02" UriSource="../Resource/g4_2.bmp" />
+    <!-- [→CSV] -->
+    <BitmapImage x:Key="imgExp" UriSource="../Resource/4_1.bmp" />
+    <!-- [検索クリア] -->
+    <BitmapImage x:Key="imgKensakuClear" UriSource="../Resource/3_3.bmp" />
+    <!-- [→] -->
+    <BitmapImage x:Key="imgRight" UriSource="../Resource/3_2.bmp" />
+    <!-- [←] -->
+    <BitmapImage x:Key="imgLeft" UriSource="../Resource/3_1.bmp" />
+    <!-- [→CSV] -->
+    <BitmapImage x:Key="imgExpHistory" UriSource="../Resource/2_2.bmp" />
+    <!-- [←CSV] -->
+    <BitmapImage x:Key="imgInpHistory" UriSource="../Resource/2_1.bmp" />
+    <!-- [検索ヘルプ] -->
+    <BitmapImage x:Key="imgButtonHelp" UriSource="../Resource/button_help.bmp" />
+    <!-- [検索実行] -->
+    <BitmapImage x:Key="imgMegane" UriSource="../Resource/megane.bmp" />
+    <!-- [検索クリア] -->
+    <BitmapImage x:Key="imgKensakuClear2" UriSource="../Resource/1_2.bmp" />
+    <!-- [←戻る] -->
+    <BitmapImage x:Key="imgBack" UriSource="../Resource/1_1.bmp" />
+</ResourceDictionary>

@@ -1,0 +1,835 @@
+﻿<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F1F700B3-C5D0-49CF-9A90-1B8FED3F0AF8}</ProjectGuid>
+    <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</ProjectTypeGuids>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>CT</RootNamespace>
+    <AssemblyName>CT2025Z1</AssemblyName>
+    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
+    <MyType>Custom</MyType>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <IncrementalBuild>true</IncrementalBuild>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>
+    </DocumentationFile>
+    <NoWarn>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036,42314</NoWarn>
+    <WarningsAsErrors>
+    </WarningsAsErrors>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <IncrementalBuild>false</IncrementalBuild>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>
+    </DocumentationFile>
+    <NoWarn>41999,42016,42017,42018,42019,42020,42021,42022,42032,42036,42314</NoWarn>
+    <WarningsAsErrors>
+    </WarningsAsErrors>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup>
+    <ApplicationIcon>..\Resource\CT.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="C1.WPF.4">
+      <SpecificVersion>False</SpecificVersion>
+    </Reference>
+    <Reference Include="C1.WPF.DateTimeEditors.4">
+      <SpecificVersion>False</SpecificVersion>
+    </Reference>
+    <Reference Include="C1.WPF.Extended.4, Version=4.0.20183.611, Culture=neutral, PublicKeyToken=2aa4ec5576d6c3ce, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\ComponentOne\Studio for WPF\Bin\v4\C1.WPF.Extended.4.dll</HintPath>
+    </Reference>
+    <Reference Include="C1.WPF.FlexGrid.4">
+      <SpecificVersion>False</SpecificVersion>
+    </Reference>
+    <Reference Include="C1.WPF.RichTextBox.4">
+      <SpecificVersion>False</SpecificVersion>
+    </Reference>
+    <Reference Include="C1.WPF.Toolbar.4">
+      <SpecificVersion>False</SpecificVersion>
+    </Reference>
+    <Reference Include="LinqToXaml, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\LinqToXaml.1.0.4\lib\net35\LinqToXaml.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.WindowsAPICodePack-Core.1.1.0.2\lib\Microsoft.WindowsAPICodePack.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack.Shell, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.WindowsAPICodePack-Shell.1.1.0.0\lib\Microsoft.WindowsAPICodePack.Shell.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack.ShellExtensions, Version=1.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.WindowsAPICodePack-Shell.1.1.0.0\lib\Microsoft.WindowsAPICodePack.ShellExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Runtime.Remoting" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xaml">
+      <RequiredTargetFramework>4.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\AlertDaimonWindow.xaml.vb">
+      <Link>AlertDaimonWindow.xaml.vb</Link>
+      <DependentUpon>AlertDaimonWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="..\Application.xaml.vb">
+      <Link>Application.xaml.vb</Link>
+      <DependentUpon>Application.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="..\clsBoot.vb">
+      <Link>clsBoot.vb</Link>
+    </Compile>
+    <Compile Include="..\clsWindowMenuBehaviors.vb">
+      <Link>clsWindowMenuBehaviors.vb</Link>
+    </Compile>
+    <Compile Include="..\clsWindowNotClose.vb">
+      <Link>clsWindowNotClose.vb</Link>
+    </Compile>
+    <Compile Include="..\clsCTCommonSettings.vb">
+      <Link>clsCTCommonSettings.vb</Link>
+    </Compile>
+    <Compile Include="..\clsCTSettings.vb">
+      <Link>clsCTSettings.vb</Link>
+    </Compile>
+    <Compile Include="..\clsCTUserSettings.vb">
+      <Link>clsCTUserSettings.vb</Link>
+    </Compile>
+    <Compile Include="..\MainWindow.xaml.vb">
+      <Link>MainWindow.xaml.vb</Link>
+      <DependentUpon>MainWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="..\AlertDocOpenedWindow.xaml.vb">
+      <Link>AlertDocOpenedWindow.xaml.vb</Link>
+      <DependentUpon>AlertDocOpenedWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="..\mdlCommon.vb">
+      <Link>mdlCommon.vb</Link>
+    </Compile>
+    <Compile Include="..\mdlCommon2.vb">
+      <Link>mdlCommon2.vb</Link>
+    </Compile>
+    <Compile Include="..\OptionWindow.xaml.vb">
+      <Link>OptionWindow.xaml.vb</Link>
+      <DependentUpon>OptionWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="..\StartUpWindow.xaml.vb">
+      <Link>StartUpWindow.xaml.vb</Link>
+      <DependentUpon>StartUpWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="..\SucceedDBWindow.xaml.vb">
+      <Link>SucceedDBWindow.xaml.vb</Link>
+      <DependentUpon>SucceedDBWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="..\UpdateProgressWindow.xaml.vb">
+      <Link>UpdateProgressWindow.xaml.vb</Link>
+      <DependentUpon>UpdateProgressWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="..\VersionWindow.xaml.vb">
+      <Link>VersionWindow.xaml.vb</Link>
+      <DependentUpon>VersionWindow.xaml</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="System.Threading.Tasks" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows" />
+    <Import Include="System.Windows.Controls" />
+    <Import Include="System.Windows.Data" />
+    <Import Include="System.Windows.Documents" />
+    <Import Include="System.Windows.Input" />
+    <Import Include="System.Windows.Shapes" />
+    <Import Include="System.Windows.Media" />
+    <Import Include="System.Windows.Media.Imaging" />
+    <Import Include="System.Windows.Navigation" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\AlertMakeTestWindow.xaml.vb">
+      <Link>AlertMakeTestWindow.xaml.vb</Link>
+      <DependentUpon>AlertMakeTestWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="..\AlertTrayClearWindow.xaml.vb">
+      <Link>AlertTrayClearWindow.xaml.vb</Link>
+      <DependentUpon>AlertTrayClearWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="..\AlertWebUpdate2Window.xaml.vb">
+      <Link>AlertWebUpdate2Window.xaml.vb</Link>
+      <DependentUpon>AlertWebUpdate2Window.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="..\JKOptionWindow.xaml.vb">
+      <Link>JKOptionWindow.xaml.vb</Link>
+      <DependentUpon>JKOptionWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="..\InitSetUpWindow.xaml.vb">
+      <Link>InitSetUpWindow.xaml.vb</Link>
+      <DependentUpon>InitSetUpWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="..\MakeTestWizWindow.xaml.vb">
+      <Link>MakeTestWizWindow.xaml.vb</Link>
+      <DependentUpon>MakeTestWizWindow.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="..\WorkingProgress.xaml.vb">
+      <Link>WorkingProgress.xaml.vb</Link>
+      <DependentUpon>WorkingProgress.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="mdlSubject_Z1.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="My Project\MyExtensions\MyWpfExtension.vb">
+      <VBMyExtensionTemplateID>Microsoft.VisualBasic.WPF.MyExtension</VBMyExtensionTemplateID>
+      <VBMyExtensionTemplateVersion>1.0.0.0</VBMyExtensionTemplateVersion>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Licenses.licx" />
+    <None Include="app.manifest" />
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="..\AlertDaimonWindow.xaml">
+      <Link>AlertDaimonWindow.xaml</Link>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="..\Application.xaml">
+      <Link>Application.xaml</Link>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="..\MainWindow.xaml">
+      <Link>MainWindow.xaml</Link>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="..\AlertDocOpenedWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <Link>AlertDocOpenedWindow.xaml</Link>
+    </Page>
+    <Page Include="..\AlertMakeTestWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <Link>AlertMakeTestWindow.xaml</Link>
+    </Page>
+    <Page Include="..\AlertTrayClearWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <Link>AlertTrayClearWindow.xaml</Link>
+    </Page>
+    <Page Include="..\AlertWebUpdate2Window.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <Link>AlertWebUpdate2Window.xaml</Link>
+    </Page>
+    <Page Include="..\JKOptionWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <Link>JKOptionWindow.xaml</Link>
+    </Page>
+    <Page Include="..\InitSetUpWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <Link>InitSetUpWindow.xaml</Link>
+    </Page>
+    <Page Include="..\MakeTestWizWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <Link>MakeTestWizWindow.xaml</Link>
+    </Page>
+    <Page Include="..\OptionWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <Link>OptionWindow.xaml</Link>
+    </Page>
+    <Page Include="..\StartUpWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <Link>StartUpWindow.xaml</Link>
+    </Page>
+    <Page Include="..\SucceedDBWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <Link>SucceedDBWindow.xaml</Link>
+    </Page>
+    <Page Include="..\Themes\Dictionary1.xaml">
+      <Link>Themes\Dictionary1.xaml</Link>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="..\Themes\Dictionary2.xaml">
+      <Link>Themes\Dictionary2.xaml</Link>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="..\UpdateProgressWindow.xaml">
+      <Link>UpdateProgressWindow.xaml</Link>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="..\VersionWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+      <Link>VersionWindow.xaml</Link>
+    </Page>
+    <Page Include="..\WorkingProgress.xaml">
+      <Link>WorkingProgress.xaml</Link>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\TestOutput\output01.png">
+      <Link>Resource\output01.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\TestOutput\output02.png">
+      <Link>Resource\output02.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\TestOutput\output03.png">
+      <Link>Resource\output03.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\test_make.bmp">
+      <Link>Resource\test_make.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\credit.bmp">
+      <Link>Resource\credit.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\splash.bmp">
+      <Link>Resource\splash.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\text_size_S_on.bmp">
+      <Link>Resource\text_size_S_on.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\text_size_S_off.bmp">
+      <Link>Resource\text_size_S_off.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\text_size_M_on.bmp">
+      <Link>Resource\text_size_M_on.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\text_size_M_off.bmp">
+      <Link>Resource\text_size_M_off.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\text_size_L_on.bmp">
+      <Link>Resource\text_size_L_on.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\text_size_L_off.bmp">
+      <Link>Resource\text_size_L_off.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\CT.ico">
+      <Link>Resource\CT.ico</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_csv_import - A.png">
+      <Link>Resource\icon_csv_import - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_clear_tray - E.png">
+      <Link>Resource\icon_clear_tray - E.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_create_test - B.png">
+      <Link>Resource\icon_create_test - B.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_arrow_down - C.png">
+      <Link>Resource\icon_arrow_down - C.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_arrow_up - C.png">
+      <Link>Resource\icon_arrow_up - C.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_check_off - A.png">
+      <Link>Resource\icon_check_off - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_check_on - D.png">
+      <Link>Resource\icon_check_on - D.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_tray - A.png">
+      <Link>Resource\icon_tray - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_csv_export - A.png">
+      <Link>Resource\icon_csv_export - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_arrow_forward - C.png">
+      <Link>Resource\icon_arrow_forward - C.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_arrow_back - C.png">
+      <Link>Resource\icon_arrow_back - C.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_help.png">
+      <Link>Resource\icon_help.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_search.png">
+      <Link>Resource\icon_search.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_clear - F.png">
+      <Link>Resource\icon_clear - F.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_back - A.png">
+      <Link>Resource\icon_back - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_pdf - A.png">
+      <Link>Resource\icon_pdf - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_pdf_off - A.png">
+      <Link>Resource\icon_pdf_off - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_text - A.png">
+      <Link>Resource\icon_text - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_text_off - A.png">
+      <Link>Resource\icon_text_off - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_all - A.png">
+      <Link>Resource\icon_all - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_all_off - A.png">
+      <Link>Resource\icon_all_off - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_single - A.png">
+      <Link>Resource\icon_single - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_single_off - A.png">
+      <Link>Resource\icon_single_off - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_answer - A.png">
+      <Link>Resource\icon_answer - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_answer_off - A.png">
+      <Link>Resource\icon_answer_off - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_explanation - A.png">
+      <Link>Resource\icon_explanation - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_explanation_off - A.png">
+      <Link>Resource\icon_explanation_off - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_analysis - A.png">
+      <Link>Resource\icon_analysis - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_analysis_off - A.png">
+      <Link>Resource\icon_analysis_off - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_expand - E.png">
+      <Link>Resource\icon_expand - E.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_compress - E.png">
+      <Link>Resource\icon_compress - E.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_lock - A.png">
+      <Link>Resource\icon_lock - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_unlock - C.png">
+      <Link>Resource\icon_unlock - C.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_scale - E-mini_left.png">
+      <Link>Resource\icon_scale - E-mini_left.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_scale - E-mini_right.png">
+      <Link>Resource\icon_scale - E-mini_right.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_scale - E-mini_down.png">
+      <Link>Resource\icon_scale - E-mini_down.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_scale - E-mini_up.png">
+      <Link>Resource\icon_scale - E-mini_up.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_tray_off - A.png">
+      <Link>Resource\icon_tray_off - A.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_scale - E-mini_down_over.png">
+      <Link>Resource\icon_scale - E-mini_down_over.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_scale - E-mini_left_over.png">
+      <Link>Resource\icon_scale - E-mini_left_over.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_scale - E-mini_right_over.png">
+      <Link>Resource\icon_scale - E-mini_right_over.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_scale - E-mini_up_over.png">
+      <Link>Resource\icon_scale - E-mini_up_over.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_sound - B.png">
+      <Link>Resource\icon_sound - B.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\icon_sound_off - B.png">
+      <Link>Resource\icon_sound_off - B.png</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\button_help.bmp">
+      <Link>Resource\button_help.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\megane.bmp">
+      <Link>Resource\megane.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\4_1.bmp">
+      <Link>Resource\4_1.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\4_3.bmp">
+      <Link>Resource\4_3.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\3_1.bmp">
+      <Link>Resource\3_1.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\3_2.bmp">
+      <Link>Resource\3_2.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\3_3.bmp">
+      <Link>Resource\3_3.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\1_1.bmp">
+      <Link>Resource\1_1.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\1_2.bmp">
+      <Link>Resource\1_2.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\2_1.bmp">
+      <Link>Resource\2_1.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\2_2.bmp">
+      <Link>Resource\2_2.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\5_1.bmp">
+      <Link>Resource\5_1.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\5_2.bmp">
+      <Link>Resource\5_2.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\5_3.bmp">
+      <Link>Resource\5_3.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\5_4.bmp">
+      <Link>Resource\5_4.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\7_1.bmp">
+      <Link>Resource\7_1.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\7_1b.bmp">
+      <Link>Resource\7_1b.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\7_2.bmp">
+      <Link>Resource\7_2.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\8_1.bmp">
+      <Link>Resource\8_1.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\6_7.bmp">
+      <Link>Resource\6_7.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\6_6.bmp">
+      <Link>Resource\6_6.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\6_5.bmp">
+      <Link>Resource\6_5.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\6_4.bmp">
+      <Link>Resource\6_4.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\6_3.bmp">
+      <Link>Resource\6_3.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\g6_3.bmp">
+      <Link>Resource\g6_3.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\g6_4.bmp">
+      <Link>Resource\g6_4.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\g6_5.bmp">
+      <Link>Resource\g6_5.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\g6_6.bmp">
+      <Link>Resource\g6_6.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\g6_7.bmp">
+      <Link>Resource\g6_7.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\4_2.bmp">
+      <Link>Resource\4_2.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\4_4.bmp">
+      <Link>Resource\4_4.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\7_2b.bmp">
+      <Link>Resource\7_2b.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\8_1b.bmp">
+      <Link>Resource\8_1b.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\6_9.bmp">
+      <Link>Resource\6_9.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\6_10.bmp">
+      <Link>Resource\6_10.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\g6_9.bmp">
+      <Link>Resource\g6_9.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\g6_10.bmp">
+      <Link>Resource\g6_10.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\g6_11.bmp">
+      <Link>Resource\g6_11.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\6_11.bmp">
+      <Link>Resource\6_11.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\Resource\g4_2.bmp">
+      <Link>Resource\g4_2.bmp</Link>
+    </Resource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>

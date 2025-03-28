@@ -1,0 +1,67 @@
+﻿<Window x:Class="SucceedDBWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CT"
+        mc:Ignorable="d"
+        Title="データベース継承設定" Height="510.25" Width="577.5" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Icon="Resource/CT.ico">
+    <Window.Resources>
+        <BitmapImage x:Key="imgCredit" UriSource="Resource/credit.bmp" />
+    </Window.Resources>
+    <Grid>
+        <Canvas>
+            <Image x:Name="image" Height="93" Canvas.Left="30" Canvas.Top="10" Width="210" Source="{StaticResource imgCredit }" />
+            <Label x:Name="lblTitle" Content="大学入学共通テスト問題データベース" Canvas.Left="257" Canvas.Top="10" Width="293" HorizontalContentAlignment="Center" />
+            <Label x:Name="lblSubjectName" Content="科目名" Canvas.Left="257" Canvas.Top="36" Width="293" HorizontalContentAlignment="Center" />
+            <Label x:Name="lblMessage" Content="データベース継承設定" Canvas.Left="257" Canvas.Top="62" Width="293" HorizontalContentAlignment="Center" />
+            <Border x:Name="Panel_1" Visibility="Visible" BorderBrush="Gray" BorderThickness="1" Height="320" Canvas.Left="30" Canvas.Top="108" Width="520">
+                <Canvas>
+                    <Label Content="データベース継承設定" Canvas.Left="5" Canvas.Top="5" FontSize="16" Foreground="Red" />
+                    <Label Content="(1/3)" Canvas.Left="460" Canvas.Top="5" Foreground="DeepSkyBlue" />
+                    <Label Content="古いバージョンのデータベースが見つかりました。" Canvas.Left="20" Canvas.Top="60" />
+                    <Label x:Name="lblFoundVer" Content="[  センターTen20xx  ]" Canvas.Left="20" Canvas.Top="80" FontWeight="Bold" />
+                    <Label Content="古いデータベースの内容を新しいデータベースに継承することができます。" Canvas.Left="20" Canvas.Top="110" />
+                    <Label Content="次へのボタンをクリックしてください。" Canvas.Left="20" Canvas.Top="140" />
+                </Canvas>
+            </Border>
+            <Border x:Name="Panel_2" Visibility="Hidden" BorderBrush="Gray" BorderThickness="1" Height="320" Canvas.Left="30" Canvas.Top="108" Width="520">
+                <Canvas>
+                    <Label Content="継承項目設定" Canvas.Left="5" Canvas.Top="5" FontSize="16" Foreground="Red" />
+                    <Label Content="(2/3)" Canvas.Left="460" Canvas.Top="5" Foreground="DeepSkyBlue" />
+                    <Label x:Name="lblSucceedType" Content="( センターTen20xx → センターTen20xx )" Canvas.Left="20" Canvas.Top="40" />
+                    <GroupBox x:Name="gboxFreeWord" Header="検索" Canvas.Left="20" Canvas.Top="70" Height="58" Width="190">
+                        <CheckBox x:Name="chkFreeWord" Content="全文検索使用ワード履歴" Margin="20,10,20,0" IsChecked="True" />
+                    </GroupBox>
+                    <GroupBox x:Name="gboxMainMemo" Header="問題プレビュー" Canvas.Left="260" Canvas.Top="70" Height="80" Width="190">
+                        <StackPanel>
+                            <CheckBox x:Name="chkBikou" Content="備考" Margin="20,10,10,0" IsChecked="True" />
+                            <CheckBox x:Name="chkMainMemo" Content="メモ" Margin="20,10,10,0" IsChecked="True" />
+                        </StackPanel>
+                    </GroupBox>
+                    <GroupBox x:Name="gboxHistory" Header="ヒストリー" Canvas.Left="20" Canvas.Top="150" Height="58" Width="190">
+                        <CheckBox x:Name="chkHistory" Content="テスト作成履歴" Margin="20,10,20,0" IsChecked="True" />
+                    </GroupBox>
+                    <Label Content="※チェックしない項目については、新しいデータベースに継承されません。" Canvas.Left="90" Canvas.Top="240" />
+                </Canvas>
+            </Border>
+            <Border x:Name="Panel_3" Visibility="Hidden" BorderBrush="Gray" BorderThickness="1" Height="320" Canvas.Left="30" Canvas.Top="108" Width="520">
+                <Canvas>
+                    <Label Content="設定終了" Canvas.Left="5" Canvas.Top="5" FontSize="16" Foreground="Red" />
+                    <Label Content="(3/3)" Canvas.Left="460" Canvas.Top="5" Foreground="DeepSkyBlue" />
+                    <Label Content="ここまでの設定でよろしければ[完了]をクリックしてください。" Canvas.Left="20" Canvas.Top="60" />
+                    <Label Content="後から設定を変更することはできません。" Canvas.Left="20" Canvas.Top="100" />
+                    <Label Content="設定をやり直す場合は[戻る]をクリックしてください。" Canvas.Left="20" Canvas.Top="120" />
+                </Canvas>
+            </Border>
+            <Border x:Name="Panel_4" Visibility="Hidden" BorderBrush="Gray" BorderThickness="1" Height="320" Canvas.Left="30" Canvas.Top="108" Width="520" Cursor="Wait">
+                <Canvas>
+                    <Label Content="データベース更新中" Canvas.Left="5" Canvas.Top="5" FontSize="16" Foreground="Red" />
+                    <Label Content="しばらくお待ちください。" Canvas.Left="180" Canvas.Top="142" FontSize="16" />
+                </Canvas>
+            </Border>
+            <Button x:Name="btnBack" Content="戻る" Canvas.Left="324" Canvas.Top="440" Width="100" Height="26"/>
+            <Button x:Name="btnForward" Content="次へ" Canvas.Left="448" Canvas.Top="440" Width="100" Height="26"/>
+        </Canvas>
+    </Grid>
+</Window>

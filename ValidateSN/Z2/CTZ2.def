@@ -1,0 +1,4 @@
+LIBRARY "ValidateSNCTZ2"
+
+EXPORTS
+	ValidateSNCTZ2	@1

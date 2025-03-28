@@ -1,0 +1,26 @@
+﻿<Window x:Class="MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="センターTen$$CTYEAR$$ DVD 起動メニュー" Height="456" Width="528" ResizeMode="NoResize" Icon="Resource/AutoRun.ico" WindowStartupLocation="CenterScreen">
+    <Window.Background>
+        <ImageBrush ImageSource="Resource/AutoRun.bmp" />
+    </Window.Background>
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Cursor" Value="Hand" />
+        </Style>
+    </Window.Resources>
+    <Grid>
+        <Canvas>
+            <Button x:Name="btnReadMe" Content="かならずお読みください" Canvas.Left="159" Canvas.Top="158" Width="190" Height="22" FontSize="12"/>
+            <Button x:Name="btnInstall" Content="プログラムのインストール" Canvas.Left="159" Canvas.Top="200" Width="190" Height="38" FontSize="12"/>
+            <Button x:Name="btnExcelLauncher" Content="EXCEL Launcher を起動" Canvas.Left="270" Canvas.Top="258" Width="185" Height="58" FontSize="12"/>
+            <Button x:Name="btnRefData" Content="DVD-ROM（データ）を参照" Canvas.Left="44" Canvas.Top="293" Width="185" Height="22" FontSize="12"/>
+            <Button x:Name="btnPDFManual" Content="ＰＤＦマニュアル" Canvas.Left="44" Canvas.Top="258" Width="185" Height="22" FontSize="12"/>
+            <Button x:Name="btnExit" Content="終了" Canvas.Left="376" Canvas.Top="332" Width="79" Height="22" FontSize="12"/>
+        </Canvas>
+    </Grid>
+</Window>

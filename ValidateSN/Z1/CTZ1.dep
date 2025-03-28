@@ -1,0 +1,10 @@
+# Microsoft Developer Studio Generated Dependency File, included by CTZ1.mak
+
+.\StdAfx.cpp : \
+	".\StdAfx.h"\
+	"c:\program files\microsoft visual studio\vc98\include\basetsd.h"\
+	
+
+.\CTZ1.cpp : \
+	".\CTZ1.h"\
+	
